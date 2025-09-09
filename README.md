@@ -54,14 +54,6 @@ A migração para **AWS (Amazon Web Services)** trará redução de custos, aume
 
 ---
 
-## ✅ Próximos Passos
-1. Criar conta AWS e configurar políticas de acesso seguras (IAM).  
-2. Migrar dados de estoque e clientes para o **Amazon RDS**.  
-3. Armazenar documentos e relatórios em **Amazon S3**.  
-4. Disponibilizar catálogo digital via **CloudFront**.  
-5. Monitorar custos e ajustar recursos conforme crescimento da operação.  
-
----
 
 ## 🏁 Conclusão
 A adoção da nuvem através da AWS representa um **marco estratégico** para a **Abstergo Industries**.  
